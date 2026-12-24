@@ -13,11 +13,13 @@
     width: 100%;
     height: 100%;
     background: #771818;
-	color: #E7D7B6;
+	/* color: #E7D7B6; */
+    color: red;
     display: flex;
     justify-content: center;
     align-items: center;
     z-index: 9999;
+    
 }
 
 
