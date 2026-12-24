@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metro Kebab</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Metro.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+
+
+    <!--   Pre-loader   -->
+    <div id="loader">
+        <img src="https://i.pinimg.com/originals/49/23/29/492329d446c422b0483677d0318ab4fa.gif"/>
+    </div>
+
+    <div class="header-wrap">
+
+    <div class="carosal">
+        <div class="group">
+            <div class="card" id="card1">⚡Premium Quality for Restaurants and Professionals</div>
+            <div class="card" id="card2">⚡Fast Deliveries and Reliable Service You Trust</div>
+            <div class="card" id="card3">⚡More than 100 quality products for hospitality</div>
+            <div class="card" id="card4">⚡Your Wholesale Supplier of Kebabs, Breads & Sauces</div>
+            <div class="card" id="card5">⚡Wholesale Supply of Kebab Product across Spain</div>
+        </div>
+        <div class="group">
+            <div class="card" id="card6">⚡Premium Quality for Restaurants and Professionals</div>
+            <div class="card" id="card7">⚡Fast Deliveries and Reliable Service You Trust</div>
+            <div class="card" id="card8">⚡More than 100 quality products for hospitality</div>
+            <div class="card" id="card9">⚡Your Wholesale Supplier of Kebabs, Breads & Sauces</div>
+            <div class="card" id="card10">⚡Wholesale Supply of Kebab Product across Spain</div>
+        </div>
+    </div>
+    </div>
+
+
+    <div class="site-header">
+        <a class="brand">
+            <img src="metrologo.png">
+        </a>
+
+        <nav class="main-nav">
+            <a href="http://127.0.0.1:5500/Metro%20Home/Metro.html">Home</a>
+
+            <li class="dropdown">
+                <a href="http://127.0.0.1:5500/Services%20Metro/service.html">PRODUCTS</a>
+
+                <ul class="dropdown-menu">
+                   <li><a href="http://127.0.0.1:5500/sauces/sauces.html">Sauces and spices</a></li>
+                   <li><a href="http://127.0.0.1:5500/cheese/cheese.html">Cheese and dairy products</a></li>
+                   <li><a href="http://127.0.0.1:5500/Turkish/turkish.html">Turkish products and sweets</a></li>
+                   <li><a href="http://127.0.0.1:5500/meat/meat.html">Meat products</a></li>
+                   <li><a href="http://127.0.0.1:5500/bread/bread.html">Breads and wraps</a></li>
+                   <li><a href="http://127.0.0.1:5500/Package/package.html">Packaging materials</a></li>
+                   <li><a href="http://127.0.0.1:5500/Rice/rice.html">Rice, flour, and kitchen basics</a></li>
+                   <li><a href="http://127.0.0.1:5500/Frozen/frozen.html">Frozen foods</a></li>
+                   <li><a href="http://127.0.0.1:5500/fries/fries.html">Potatoes and French fries</a></li>
+                </ul>
+
+            </li>
+
+            <a href="http://127.0.0.1:5500/Metro%20About/about.html">About</a>
+            <a href="http://127.0.0.1:5500/Metro%20Contact/contact.html">Contact Us</a>
+        </nav>
+        
+        <div class="search-div">
+           <button class="contact-button" type="button">
+               <span class="contact-number">+34 632 43 44 94</span>
+           </button>
+
+           <div id="search-icon"><svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="100" height="100" viewBox="0 0 30 30"><path d="M 13 3 C 7.4889971 3 3 7.4889971 3 13 C 3 18.511003 7.4889971 23 13 23 C 15.396508 23 17.597385 22.148986 19.322266 20.736328 L 25.292969 26.707031 A 1.0001 1.0001 0 1 0 26.707031 25.292969 L 20.736328 19.322266 C 22.148986 17.597385 23 15.396508 23 13 C 23 7.4889971 18.511003 3 13 3 z M 13 5 C 17.430123 5 21 8.5698774 21 13 C 21 17.430123 17.430123 21 13 21 C 8.5698774 21 5 17.430123 5 13 C 5 8.5698774 8.5698774 5 13 5 z"></path></svg></div>
+           
+        </div>
+
+        <div class="search-panel actives" id="search-panel">
+            <input type="text" id="search-input" placeholder="Search products...">
+            <div class="product"><a href="#pro1-img">Chicken Kebab</a></div>
+            <div class="product"><a href="#pro2-img">Beef kebab</a></div>
+            <div class="product"><a href="#pro3-img">Turkey Beef</a></div>
+            <div class="product"><a href="#pro4-img">Lamb Kebab</a></div>
+            <div class="product"><a href="#pro5-img">Sliced Chicken</a></div>
+            <div class="product"><a href="#pro6-img">Sliced Beef</a></div>
+            <!-- Sauces & Spices -->
+            <div class="product"><a href="../sauces/sauces.html#pro1-img">Mayonnaise</a></div>
+            <div class="product"><a href="../sauces/sauces.html#pro2-img">Ketchup</a></div>
+            <div class="product"><a href="../sauces/sauces.html#pro3-img">Spicy</a></div>
+            <div class="product"><a href="../sauces/sauces.html#pro4-img">Jalapeños</a></div>
+            <div class="product"><a href="../sauces/sauces.html#pro5-img">Parsley</a></div>
+            <div class="product"><a href="../sauces/sauces.html#pro6-img">Oregano Leaves</a></div>
+            <div class="product"><a href="../sauces/sauces.html#pro7-img">Garlic</a></div>
+            <div class="product"><a href="../sauces/sauces.html#pro8-img">Garlic Gruyled</a></div>
+
+            <div class="product"><a href="../cheese/cheese.html#pro1-img">Cheese</a></div>
+            <div class="product"><a href="../cheese/cheese.html#pro2-img">Mozzarella</a></div>
+
+            <div class="product"><a href="../Turkish/turkish.html">Sweet</a></div>
+            <div class="product"><a href="../Turkish/turkish.html#pro2-img">Jam E Shiri</a></div>
+
+
+            
+
+            <p id="no-item">No item found!</p>
+        </div>
+
+    </div>
+
+    
+    <!-- <div class="search-panel actives" id="search-panel">
+            <input type="text" placeholder="Search products...">
+            <div class="product">Nike Shoes</div>
+            <div class="product">Adidas Shoes</div>
+            <div class="product">Puma Shirt</div>
+            <div class="product">Samsung Mobile</div>
+
+            <p id="no-item">No item found!</p>
+    </div> -->
+
+    
+
+    <div class="hero-section" style="background-image: url(hero-background-img.png);">
+        
+        <div class="hero-head">
+            <div id="hero-para"><p>FEEL the fire in every bite</p></div>
+            <h1 id="hero-heading">SEEKH KEBAB</h1>
+        </div>
+        <div class="hero-img1"> 
+            <img src="kebab.png">
+        </div>
+        <div class="hero-img2">
+            <img src="sticker.png">
+        </div>
+    </div>
+
+
+
+    <div class="products-head">
+        <p id="prop1">PRODUCT CATALOG</p>
+        <h1 id="proh1">All our products</h1>
+    </div>
+    <div class="product-menu">
+           <div class="menu-1"><a>Kebabs</a></div>
+           <div class="menu-2"><a>Accessories</a></div>
+           <div class="menu-3" href="http://127.0.0.1:5500/bread/bread.html"><a href="http://127.0.0.1:5500/bread/bread.html">Breads</a></div>
+           <div class="menu-4"><a href="http://127.0.0.1:5500/Package/package.html">Packaging</a></div>
+           <div class="menu-5"><a href="http://127.0.0.1:5500/sauces/sauces.html">Sauces</a></div>
+    </div>
+
+
+    <div class="products1">
+        <div class="pro1">
+            <div id="pro1-img"><img src="pro-img1.png"></div>
+            <h2 id="pro1-h">Chicken kebab</h2>
+            <p id="pro1-p">Juicy marinated chicken, cooked on a rotisserie. Tender texture and mild flavor. Ideal for traditional döner. Minimum: 10 kg-50 kg.</p>
+            <div id="pro1-b">View details</div>
+        </div>
+        <div class="pro2">
+            <div id="pro2-img"><img src="pro-img2.png"></div>
+            <h2 id="pro2-h">Beef kebab</h2>
+            <p id="pro2-p">Selected beef with touch of traditional spices. Intense flavor and superior performance for daily use. Minimum: 10 kg – 30 kg.</p>
+            <div id="pro2-b">View details</div>
+        </div>
+        <div class="pro3">
+            <div id="pro3-img"><img src="pro-img3.png"></div>
+            <h2 id="pro3-h">Turkey + Beef (steak)</h2>
+            <p id="pro3-p">A balanced and smooth combination of turkey and beef fillet. Less fat, same great taste. Perfect for light menus. Sizes: 10–25 kg.</p>
+            <div id="pro3-b">View details</div>
+        </div>
+    </div>
+    
+    <div class="products2">
+        <div class="pro4">
+            <div id="pro4-img"><img src="pro-img4.png"></div>
+            <h2 id="pro4-h">Lamb Kebab</h2>
+            <p id="pro4-p">Authentic lamb kebab with Mediterranean spices. Traditional flavor your customers will recognize and enjoy every day. Sizes: 7<br>–15 kg.</p>
+            <div id="pro4-b">View details</div>
+        </div>
+        <div class="pro5">
+            <div id="pro5-img"><img src="pro-img5.png"></div>
+            <h2 id="pro5-h">Sliced Chicken</h2>
+            <p id="pro5-p">Pre-cut chicken meat, ready to serve quickly. Streamlines work during peak hours without sacrificing quality. Sizes: 1,<br> 2 kg.</p>
+            <div id="pro5-b">View details</div>
+        </div>
+        <div class="pro6">
+            <div id="pro6-img"><img src="pro-img6.png"></div>
+            <h2 id="pro6-h">Sliced Beef</h2>
+            <p id="pro6-p">Ready-to-serve sliced beef, busy commercial kitchens. Efficiency in kitchen while maintaining consistent quality. Sizes: 1, 2 kg</p>
+            <div id="pro6-b">View details</div>
+        </div>
+    </div><form></form>
+
+
+    <div class="diff">
+        <p id="diff-p1">WHY CHOOSE US?</p>
+        <h2 id="diff-h">What makes us different</h2>
+        <p id="diff-p2">For over 13 years, we have been the trusted supplier for restaurants and hospitality professionals throughout Spain.</p>
+    </div>
+
+    
+    <div class="praise1">
+        <div class="praise-box1">
+            <div id="icon-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg></div>
+            <h3 id="praise-h3">Premium Quality</h3>
+            <p id="praise-p">We select each product according to<br> exacting criteria of flavor, texture, and<br> traceability. Only the best reaches your<br> kitchen.</p>
+        </div>
+        <div class="praise-box1">
+            <div id="icon-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 3h15v13H1z"></path><path d="M16 8h4l3 3v5h-7V8z"></path><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg></div>
+            <h3 id="praise-h3">Fast Delivery</h3>
+            <p id="praise-p">Optimized routes and our own fleet to<br> ensure your order arrives within 24–48<br> hours, coordinated according to your<br> opening hours.</p>
+        </div>
+        <div class="praise-box1">
+            <div id="icon-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 1 0 0 7h5a3.5 3.5 0 1 1 0 7H6"></path></svg></div>
+            <h3 id="praise-h3">Wholesale Prices</h3>
+            <p id="praise-p">Tiered pricing based on volume. No<br> middlemen. The more you buy, the better<br> the price for your business, maximum<br> savings guaranteed.</p>
+        </div>
+    </div>
+
+    <div class="praise2">
+        <div class="praise-box1">
+            <div id="icon-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="21 8 21 21 3 21 3 8"></polyline><rect x="1" y="3" width="22" height="5"></rect><line x1="10" y1="12" x2="14" y2="12"></line></svg></div>
+            <h3 id="praise-h3">Extensive Catalog</h3>
+            <p id="praise-p">More than 100 references: meat, frozen<br> foods, bread, sauces, cheeses, spices,<br> Turkish sweets and packaging materials.</p>
+        </div>
+        <div class="praise-box1">
+            <div id="icon-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="2" x2="12" y2="22"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5"></path><line x1="5" y1="12" x2="8" y2="9"></line><line x1="5" y1="12" x2="8" y2="15"></line><line x1="19" y1="12" x2="16" y2="9"></line><line x1="19" y1="12" x2="16" y2="15"></line></svg></div>
+            <h3 id="praise-h3">Frozen Products</h3>
+            <p id="praise-p">-18° C</p>
+        </div>
+        <div class="praise-box1">
+            <div id="icon-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg></div>
+            <h3 id="praise-h3">Professional Distribution</h3>
+            <p id="praise-p">We cover all 17 autonomous communities<br> with a B2B service designed for<br> restaurants, franchises and distributors.</p>
+        </div>
+    </div>
+
+
+    <div class="distribute">
+        <div class="dis-content">
+            <p id="dis-p1">DISTRIBUTION AREA</p>
+            <div id="dis-h2"><h2>We distribute throughout Spain</h2></div>
+            <p id="dis-p2">From our base in Madrid, we operate a logistics network covering all 17 autonomous communities. Restaurants, takeaways, caterers, and<br> distributors from anywhere in the country receive their orders on time and<br> in perfect condition.</p>
+            <div class="dis-box">
+                <div id="dis-box1">✓ Refrigerated transport</div>
+                <div id="dis-box1">✓ Coordinated delivery</div>
+                <div id="dis-box1" style="width: 160px;">✓ National coverage</div>
+            </div>
+        </div>
+        <div class="dis-img">
+            <img src="dis-img.png">  
+            <p id="dis-p">17 autonomous communities</p>     
+        </div>
+    </div>
+
+
+    <div class="logi">
+        <h2 id="logi-h1">Logistics designed for professionals</h2>
+        <div class="logi-box">
+            <div class="logi-box1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 3h15v13H1z"></path><path d="M16 8h4l3 3v5h-7V8z"></path><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+                <h4 id="logi-h2">-18° C</h4>
+                <p id="p1">-18° C</p><hr>
+                <h4 id="logi-h3">Refrigerated transport</h4>
+                <p id="p2">Our own fleet with<br> temperature control from<br> origin to destination. Fresh<br> and frozen products arrive in optimal condition.</p>
+            </div>
+            <div class="logi-box1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                <h4 id="logi-h2">24–48h</h4>
+                <p id="p1">Delivery time</p><hr>
+                <h4 id="logi-h3">Agile logistics</h4>
+                <p id="p2">Routes optimized according to your opening hours. We coordinate every delivery so<br> your kitchen never runs out of stock.</p>
+            </div>
+            <div class="logi-box1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                <h4 id="logi-h2">+200</h4>
+                <p id="p1">Associated businesses</p><hr>
+                <h4 id="logi-h3">Restoration partners</h4>
+                <p id="p2">More than 200 restaurants, takeaways and catering companies rely on Metro<br> Kebab as their main wholesale supplier.</p>
+            </div>
+            <div class="logi-box1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+                <h4 id="logi-h2">100%</h4>
+                <p id="p1">EU Conformity</p><hr>
+                <h4 id="logi-h3">Certified quality</h4>
+                <p id="p2">All our products comply with European food safety and traceability regulations.</p>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="number">
+        <div class="no-content"><p id="no-p1">OUR NUMBERS</p>
+        <h2 id="no-h1">Trust that is measured in results</h2></div>
+
+        <div class="no-box">
+            <div class="no-box1">
+                <div id="noicon-box"><svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></div>
+                <h3>500+</h3>
+                <h4>Customers</h4>
+                <pre>Restaurants, take aways and<br>                  caterings</pre>
+            </div>
+            <div class="no-box1">
+                <div id="noicon-box"><svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="16.5" y1="9.4" x2="7.5" y2="4.21"></line><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg></div>
+                <h3>100+</h3>
+                <h4>Products</h4>
+                <pre>In wholesale catalog</pre>
+            </div>
+            <div class="no-box1">
+                <div id="noicon-box"><svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 3h15v13H1z"></path><path d="M16 8h4l3 3v5h-7V8z"></path><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg></div>
+                <h3>1200+</h3>
+                <h4>Weekly Deliveries</h4>
+                <pre>Throughout Spain</pre>
+            </div>
+            <div class="no-box1">
+                <div id="noicon-box"><svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg></div>
+                <h3>13+</h3>
+                <h4>Years of Experience</h4>
+                <pre>Quality guaranteed</pre>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="reviews">
+        <div id="head">
+            <p id="p1">WHAT OUR CUSTOMERS SAY</p>
+            <h2 id="h2">Testimonials from restorers</h2>
+            <p id="p2">Professionals from all over Spain trust Metro Kebab as their wholesale supplier.</p>
+        </div>
+
+        <div class="feedbacks">
+
+            <div class="feedback-1">
+                <div id="svg"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#E7D7B6" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#E7D7B6" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#E7D7B6" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#E7D7B6" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#E7D7B6" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></div>
+                <svg id="comma" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"></path></svg><br>
+                <pre><i id="feed-p">We've been working with Metro Kebab<br>        for three years, and the quality of the<br>        meat hasn't dropped a single day. The<br>        delivery service is punctual, and the<br>        wholesale prices are the best I've found<br>        in all of Spain.</i></pre>
+
+                <div class="feed-person">
+
+                    <div id="feed-logo">C</div>
+                    <div class="name">
+                        <p id="feed-p1">Carlos mendez</p>
+                        <p id="feed-p2">Manager — El Döner Restaurant,<br> Barcelona</p>
+                    </div>
+
+                </div>   
+            </div>
+            
+            <div class="feedback-1">
+                <div id="svg"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#E7D7B6" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#E7D7B6" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#E7D7B6" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#E7D7B6" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#E7D7B6" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></div>
+                <svg id="comma" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"></path></svg><br>
+                <pre><i id="feed-p">I tried several suppliers before finding<br>       Metro Kebab. The difference is<br>       remarkable: Metro Chicken has a<br>       consistent texture and flavor that my<br>       customers notice. Plus, they resolve<br>       any issues the same day.</i></pre>
+
+                <div class="feed-person">
+
+                    <div id="feed-logo">S</div>
+                    <div class="name">
+                        <p id="feed-p1">Sergio Romero</p>
+                        <p id="feed-p2">Owner — Take Away Bosphorus,<br> Valencia</p>
+                    </div>
+
+                </div>   
+            </div>
+
+            <div class="feedback-1">
+                <div id="svg"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#E7D7B6" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#E7D7B6" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#E7D7B6" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#E7D7B6" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#E7D7B6" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></div>
+                <svg id="comma" xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"></path></svg><br>
+                <pre><i id="feed-p">We started with Metro Kebab just for<br>       meat, and now we also buy bread,<br>       sauces, and packaging materials from<br>       them. Having everything from a single<br>       supplier makes purchasing<br>       management much simpler.</i></pre>
+
+                <div class="feed-person">
+
+                    <div id="feed-logo">M</div>
+                    <div class="name">
+                        <p id="feed-p1">Mehmet Demir</p>
+                        <p id="feed-p2">Purchasing Manager — Catering Events<br> Madrid</p>
+                    </div>
+
+                </div>   
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="pre-footer">
+        <div class="pre-footer-pbox">
+            <div class="pre-foot-box">
+
+                <div class="left-content">
+                    <div class="pre-fo0tp1">
+                       <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg>
+                       WHOLESALE DISTRIBUTION
+                    </div> 
+                    <h2 id="pre-foot-h2">Are you looking for a reliable supplier<br> for your restaurant?</h2> 
+                    <p class="sale-p1">Over 100 wholesale products. Refrigerated delivery throughout<br> Spain.</p>
+                </div>
+
+                <div class="right-content">
+                    <a href="#" class="quote-btn">
+                    Request a quote <span>→</span>
+                    </a>
+                    <p class="note">No obligation · Response within 24 hours</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <div class="footer">
+
+        <div class="about-web">
+            <img src="metrologo.png">
+            <p>Your trusted wholesale supplier for<br> the hospitality, kebab and fast food<br> industries throughout Spain.</p>
+            <div class="svg-div">
+                <div id="about-svg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"></path><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.118 1.528 5.845L.057 23.522a.5.5 0 0 0 .609.61l5.77-1.515A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.882a9.875 9.875 0 0 1-5.031-1.374l-.36-.214-3.733.98.997-3.647-.235-.374A9.869 9.869 0 0 1 2.118 12C2.118 6.536 6.536 2.118 12 2.118c5.463 0 9.882 4.418 9.882 9.882 0 5.463-4.419 9.882-9.882 9.882z"></path></svg></div>
+                <div id="about-svg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg></div>
+                <div id="about-svg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.8a16 16 0 0 0 6.29 6.29l.96-.96a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></div>
+            </div> 
+        </div>
+
+
+        <div class="links">
+            <div class="quick-link">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                <p>Quick Links</p>
+            </div><br>
+
+             <pre><a href="#">Start</a></pre><br>
+             <pre><a href="http://127.0.0.1:5500/Services%20Metro/service.html">Services</a></pre><br>
+             <pre><a href="http://127.0.0.1:5500/Metro%20About/about.html">About Us</a></pre><br>
+             <pre><a href="http://127.0.0.1:5500/Metro%20Contact/contact.html">Contact</a></pre><br>
+             <pre><a>WhatsApp Direct</a></pre>
+            
+        </div>
+
+
+        <div class="links">
+            <div class="quick-link">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true"><polyline points="21 8 21 21 3 21 3 8"></polyline><rect x="1" y="3" width="22" height="5"></rect><line x1="10" y1="12" x2="14" y2="12"></line></svg>
+                <p>Categories</p>
+            </div><br>
+
+             <pre><a href="http://127.0.0.1:5500/meat/meat.html">Meat Products</a></pre><br>
+             <pre><a href="http://127.0.0.1:5500/Frozen/frozen.html">Frozen Foods</a></pre><br>
+             <pre><a href="http://127.0.0.1:5500/bread/bread.html">Breads and Wraps</a></pre><br>
+             <pre><a href="http://127.0.0.1:5500/sauces/sauces.html">Sauces and Spices</a></pre><br>
+             <pre><a href="http://127.0.0.1:5500/cheese/cheese.html">Cheese and Dairy Products</a></pre><br>
+             <pre><a href="http://127.0.0.1:5500/Package/package.html">Packaging Materials</a></pre><br>
+             <pre><a href="http://127.0.0.1:5500/Turkish/turkish.html">Turkish Products and Sweets</a></pre><br>
+             <pre><a href="http://127.0.0.1:5500/fries/fries.html">Potatoes and French Fries</a></pre>
+        </div>
+
+
+        <div class="contact">
+            <div class="quick-link">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true"><polyline points="21 8 21 21 3 21 3 8"></polyline><rect x="1" y="3" width="22" height="5"></rect><line x1="10" y1="12" x2="14" y2="12"></line></svg>
+                <a>contact</a>
+            </div><br>
+
+             <div class="email">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="15" height="15" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                <a>metrokebabsl@gmail.com</a>
+            </div><br>
+            <div class="email">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="15" height="15" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.8a16 16 0 0 0 6.29 6.29l.96-.96a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                <a>+34 632 43 44 94</a>
+            </div><br>
+            <div class="email">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="15" height="15" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                <a>Madrid, Spain</a>
+            </div><br>
+
+            <div class="schedule">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                <a>Delivery Schedule</a>
+            </div><br>
+
+            <div class="time">
+                <p id="time-p1">Monday – Friday</p>
+                <p id="time-p2">08:00 – 18:00</p>
+            </div><br><div class="time">
+                <p id="time-p1">Saturday – Friday</p>
+                <p id="time-p2">09:00 – 14:00</p>
+            </div><br><div class="time3">
+                <p id="time3-p1">Sunday</p>
+                <p id="time3-p2">Closed</p>
+            </div><br>
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+        <div class="copy-left">
+            © 2026 Metro Kebab — All rights reserved.
+        </div>
+        <div class="copy-right">
+            <p id="copy-p1">Developed by</p>
+            <p id="copy-p2">Soltekkers</p>
+        </div>
+    </div>
+
+
+    </div>
+
+
+    <script src="Metro.js"></script>
+</body>
+</html>

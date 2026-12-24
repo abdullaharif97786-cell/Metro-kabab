@@ -1,0 +1,109 @@
+
+.header-wrap {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+	/* background-color: black; */
+	width: 100%;
+	height: 80px;
+
+}
+
+
+/* marqi */
+.carosal{
+    height: 30px;
+    width: 100%;
+    /* border: 1px solid black; */
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    overflow-x: auto;
+    scrollbar-width: none;
+    /* gap: 0px; */
+	position: relative;
+    z-index: 1;
+
+}
+.carosal ::-webkit-scrollbar{
+    display: none;
+}
+.group {
+    flex: 0 0 max-content;
+	z-index: 1001;
+    width: max-content;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    /* gap: 0px; */
+    animation: spin 28s linear infinite;
+    border: 0px solid #8B1E1E;
+	font-weight: 600;
+}
+.group ::-webkit-scrollbar{
+    display: none;  
+}
+.card{
+    flex-shrink: 0;
+    height: 50px;
+    width: 400px;
+    border: 1px solid #8B1E1E;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #8B1E1E;
+    color: white;
+	font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+}
+/* @keyframes spin{
+    from {translate: 0;}
+    to {translate: -100%;}
+} */
+ @keyframes spin {
+    from { transform: translateX(0); }
+    to { transform: translateX(calc(-100%)); }
+}
+
+/* #card1{
+    width: 400px;
+}
+#card2{
+    width: 270px;
+}
+#card3{
+    width: 470px;
+}
+#card4{
+    width: 495px;
+}
+#card5{
+    width: 445px;
+} */
+
+
+
+
+
+
+
+
+
+/** Header **/
+
+.site-header {
+	display: flex;
+	align-items: center;
+    /* justify-content: center; */
+	/* justify-content: space-evenly; */
+	height: 20px;
+	background-color: white;
+	border-bottom: solid 2px #F6F6F6;
+    top: 0;
+    left: 0;
+	right: 0;
+    width: 100%;
+    position: sticky;
+    z-index: 1000;
+    display: block-inline;
+}

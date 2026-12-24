@@ -1,0 +1,66 @@
+
+.carosal{
+    height: 45px;
+    width: 100%;
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    overflow-x: auto;
+    scrollbar-width: none;
+    /* gap: 0px; */
+
+}
+.carosal ::-webkit-scrollbar{
+    display: none;
+}
+.group {
+    flex: 0 0 max-content;
+    width: max-content;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    gap: 0px;
+    animation: spin 25s linear infinite;
+    border: 1px solid #8B1E1E;
+
+}
+.group ::-webkit-scrollbar{
+    display: none;  
+}
+.card{
+    flex-shrink: 0;
+    height: 50px;
+    width: 400px;
+    border: 1px solid #8B1E1E;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #8B1E1E;
+    color: white;
+    font-size: 17px;
+}
+/* @keyframes spin{
+    from {translate: 0;}
+    to {translate: -100%;}
+} */
+ @keyframes spin {
+    from { transform: translateX(0); }
+    to { transform: translateX(calc(-100%)); }
+}
+
+/* #card1{
+    width: 400px;
+}
+#card2{
+    width: 270px;
+}
+#card3{
+    width: 470px;
+}
+#card4{
+    width: 495px;
+}
+#card5{
+    width: 445px;
+} */
